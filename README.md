@@ -45,12 +45,13 @@ I believe in continuous learning, hands-on experience, and using modern developm
 - SQL
 - Microsoft SQL Server
 - Supabase
+- XAMPP
 
 ### Tools & Technologies
 
 - Git & GitHub
 - Visual Studio Code
-- XAMPP
+
 
 ---
 
